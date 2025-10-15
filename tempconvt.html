@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Temperature Converter | Pooja Kothe</title>
+  <link rel="stylesheet" href="tempconvt.css"> 
+</head>
+<body>
+  <!-- Signature -->
+  <div class="signature">✨ Created by Pooja Kothe ✨</div>
+
+  <!-- Main App -->
+  <div class="container">
+    <h1>🌡 Temperature Converter</h1>
+
+    <label for="temperature">Enter Temperature:</label>
+    <input type="number" id="temperature" placeholder="Enter value...">
+
+    <label for="unit">Select Unit:</label>
+    <select id="unit">
+      <option value="celsius">Celsius</option>
+      <option value="fahrenheit">Fahrenheit</option>
+      <option value="kelvin">Kelvin</option>
+    </select>
+
+    <button onclick="convertTemp()">Convert</button>
+
+    <div class="result" id="result">Result will appear here</div>
+
+    <div class="footer">
+      For Demo <a href="#">Click</a>
+    </div>
+  </div>
+
+  <script>
+    function convertTemp() {
+      const temp = parseFloat(document.getElementById('temperature').value);
+      const unit = document.getElementById('unit').value;
+      const resultDiv = document.getElementById('result');
+
+      if (isNaN(temp)) {
+        resultDiv.innerHTML = "❌ Please enter a valid number!";
+        resultDiv.style.color = "#ff5555";
+        resultDiv.classList.add("show");
+        return;
+      }
+
+      let celsius, fahrenheit, kelvin;
+
+      if (unit === "celsius") {
+        celsius = temp;
+        fahrenheit = (temp * 9/5) + 32;
+        kelvin = temp + 273.15;
+      } else if (unit === "fahrenheit") {
+        fahrenheit = temp;
+        celsius = (temp - 32) * 5/9;
+        kelvin = celsius + 273.15;
+      } else if (unit === "kelvin") {
+        kelvin = temp;
+        celsius = temp - 273.15;
+        fahrenheit = (celsius * 9/5) + 32;
+      }
+
+      resultDiv.style.color = "#58a6ff";
+      resultDiv.innerHTML = `
+        <p><b>Celsius:</b> ${celsius.toFixed(2)} °C</p>
+        <p><b>Fahrenheit:</b> ${fahrenheit.toFixed(2)} °F</p>
+        <p><b>Kelvin:</b> ${kelvin.toFixed(2)} K</p>
+      `;
+
+      // Re-trigger animation
+      resultDiv.classList.remove("show");
+      void resultDiv.offsetWidth;
+      resultDiv.classList.add("show");
+    }
+  </script>
+</body>
+</html>

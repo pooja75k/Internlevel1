@@ -1,0 +1,226 @@
+  /* ---------- Background Animation ---------- */
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(-45deg, #0d1117, #1e293b, #0f172a, #161b22);
+      background-size: 400% 400%;
+      animation: gradientMove 10s ease infinite;
+      color: #e6edf3;
+      overflow-x: hidden;
+    }
+
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* ---------- Header ---------- */
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background-color: rgba(22, 27, 34, 0.8);
+      border-bottom: 1px solid #30363d;
+      box-shadow: 0 0 15px rgba(255, 255, 255, 0.05);
+    }
+
+    header h1 {
+      color: #facc15;
+      font-size: 2.2rem;
+      animation: glow 2s ease-in-out infinite alternate;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #facc15; }
+      to { text-shadow: 0 0 25px #fde047; }
+    }
+
+    header p {
+      color: #8b949e;
+      margin-top: 10px;
+      font-size: 1.1rem;
+    }
+
+    /* ---------- About Section ---------- */
+    .about {
+      text-align: center;
+      padding: 60px 20px;
+      margin: 40px auto;
+      max-width: 900px;
+      background-color: rgba(22, 27, 34, 0.9);
+      border-radius: 20px;
+      box-shadow: 0 0 25px rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(10px);
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .about h2 {
+      color: #facc15;
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+      text-shadow: 0 0 15px #facc15;
+    }
+
+    .about p {
+      font-size: 1rem;
+      color: #c9d1d9;
+      line-height: 1.8;
+    }
+
+    /* ---------- Skills Section ---------- */
+    .skills {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .skills h2 {
+      color: #facc15;
+      margin-bottom: 30px;
+      font-size: 1.8rem;
+      text-shadow: 0 0 15px #facc15;
+    }
+
+    .skill-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .skill {
+      background-color: rgba(22, 27, 34, 0.9);
+      border: 1px solid #30363d;
+      border-radius: 10px;
+      padding: 12px 20px;
+      font-size: 1rem;
+      color: #f0f0f0;
+      transition: all 0.3s ease;
+      box-shadow: 0 0 15px rgba(255, 255, 255, 0.05);
+    }
+
+    .skill:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 25px #facc15;
+      color: #facc15;
+    }
+
+    /* ---------- Projects Section ---------- */
+    .projects {
+      padding: 60px 20px;
+      text-align: center;
+      background-color: rgba(22, 27, 34, 0.7);
+    }
+
+    .projects h2 {
+      color: #facc15;
+      font-size: 1.8rem;
+      margin-bottom: 30px;
+      text-shadow: 0 0 15px #facc15;
+    }
+
+    .project-cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+    }
+
+    .card {
+      background-color: rgba(22, 27, 34, 0.9);
+      border-radius: 15px;
+      width: 280px;
+      padding: 25px;
+      text-align: center;
+      box-shadow: 0 0 25px rgba(255, 255, 255, 0.05);
+      transition: all 0.4s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 25px #facc15;
+    }
+
+    .card h3 {
+      color: #facc15;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: #c9d1d9;
+      font-size: 0.95rem;
+      margin-bottom: 15px;
+    }
+
+    .card a {
+      display: inline-block;
+      background-color: #facc15;
+      color: #000;
+      padding: 8px 15px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: all 0.3s ease;
+    }
+
+    .card a:hover {
+      background-color: #eab308;
+      box-shadow: 0 0 20px #facc15;
+    }
+
+    /* ---------- Contact Section ---------- */
+    .contact {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .contact h2 {
+      color: #facc15;
+      margin-bottom: 15px;
+      text-shadow: 0 0 15px #facc15;
+    }
+
+    .contact p {
+      color: #c9d1d9;
+      font-size: 1rem;
+    }
+
+    .contact a {
+      color: #facc15;
+      text-decoration: none;
+      font-weight: bold;
+      transition: all 0.3s ease;
+    }
+
+    .contact a:hover {
+      color: #fde047;
+      text-decoration: underline;
+    }
+
+    /* ---------- Footer ---------- */
+    footer {
+      background-color: rgba(22, 27, 34, 0.9);
+      text-align: center;
+      padding: 25px;
+      color: #8b949e;
+      border-top: 1px solid #30363d;
+    }
+
+    footer p {
+      margin: 0;
+    }
+
+    /* ---------- Responsive ---------- */
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 1.8rem;
+      }
+      .about, .skills, .projects, .contact {
+        padding: 40px 15px;
+      }
+    }
